@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "398403882099",
+    "firebase_url": "https://geowav-6adea-default-rtdb.firebaseio.com",
+    "project_id": "geowav-6adea",
+    "storage_bucket": "geowav-6adea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398403882099:android:4ab18c5023e5231953ee06",
+        "android_client_info": {
+          "package_name": "com.geotrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "398403882099-4ibkfic638m2ul2lvr2mq5sd4uj10dr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaK6s4-CuxocuOaYLz-H2ikCpX2xzNMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "398403882099-4ibkfic638m2ul2lvr2mq5sd4uj10dr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
