@@ -103,9 +103,9 @@ export function AttendanceTrendsScreen({navigation}: {navigation: any}) {
 
   const filteredRecords = useMemo(() => {
     const rangeStart =
-      dateRange === '7d'  ? startOfDay(subDays(new Date(), 7))
-      : dateRange === '14d' ? startOfDay(subDays(new Date(), 14))
-      : dateRange === '30d' ? startOfDay(subDays(new Date(), 30))
+      dateRange === '7d'  ? startOfDay(subDays(new Date(), 6))
+      : dateRange === '14d' ? startOfDay(subDays(new Date(), 13))
+      : dateRange === '30d' ? startOfDay(subDays(new Date(), 29))
       : null;
 
     return records.filter(r => {
@@ -148,7 +148,7 @@ export function AttendanceTrendsScreen({navigation}: {navigation: any}) {
       const dayEnd   = endOfDay(day);
       const dayRecs  = filteredRecords.filter(r => {
         const d = r.checkInTime?.toDate?.();
-        return d && isAfter(d, dayStart) && isBefore(d, dayEnd);
+        return d && !isBefore(d, dayStart) && !isAfter(d, dayEnd);
       });
       return {
         label: shortLabels ? format(day, 'EEE') : format(day, 'd\nMMM'),

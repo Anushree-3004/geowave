@@ -188,6 +188,7 @@ const styles = StyleSheet.create({
   barTrack: {
     justifyContent: 'flex-end',
     alignItems: 'center',
+    alignSelf: 'stretch',
   },
   bar: {
     borderTopLeftRadius: 3,
